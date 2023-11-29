@@ -31,7 +31,7 @@ OpenAI Api를 활용하여 챗봇을 DRF으로 만드는 프로젝트
 
 ![ERD](asset/ERD.png)
 
-> **User**
+- **User**
 
 email 또는 google 소셜 로그인으로 가입했는지를 구분하기 위해 `SocialType` enum을 지정, 코드상에는 다음과 같이 구현
 
@@ -49,11 +49,11 @@ class MyUser(models.Model):
 
 기본값으로 `EMAIL`을 지정하고, 하루 가능한 채팅 횟수를 제한하기 위해 `count` 컬럼을 추가
 
-> **SytemPrompt**
+- **SytemPrompt**
 
 유저가 채팅방마다 원하는 대답을 얻을 수 있도록 `SystemModel`을 `ChatHistory`테이블과 분리, `ChatRoom`은 여러개의 `SystemPrompt`를 가질수 있다.
 
-> **ChatHistory**
+- **ChatHistory**
 
 유저와 ChatGPT가 나눈 대화 내용을 저장하는 테이블로, `Role`이라는 enum을 만들어서 유저의 대화와 ChatGPT의 대화를 구분, 코드로는 다음과 같이 구현
 
@@ -122,6 +122,8 @@ class ChatHistory(BaseTime):
 
 Open Ai과 관련된 기능은 app으로 등록하지 않고 디렉토리를 따로 만들어 관리
 
+해당 폴더에는 직접 정의한 `MyOpenAiClient` 클래스가 존재하고, 이 클래스를 통해 OpenAi과 통신
+
 ---
 
 ## Api 명세서
@@ -132,6 +134,15 @@ Api 명세서: [[Api 명세서|Api]]
 
 서버 기능 구현 : [[기능|Function]]
 
-## 프론트 기능 구형
+## 프론트
 
 프론트 기능 구현: [[프론트 기능 구현|Front]]
+
+### 배포
+
+서버 배포 URL :
+프론트 배포 URL :
+
+### 이슈
+
+[[이슈 및 해결|Issue]]

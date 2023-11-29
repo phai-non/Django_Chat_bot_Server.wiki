@@ -1,7 +1,12 @@
 # DRF 서버에 구현된 기능
 
-1. [Websocket](#websocket)
-2. [자동 로그인](#자동-로그인)
+1. [JWT](#jwt)
+2. [Websocket](#websocket)
+3. [자동 로그인](#자동-로그인)
+
+## JWT
+
+장고에서 기본적으로 사용하는 세션 방식 또는 기본 Token 방식을 사용하지 않고, JWT 토큰을 사용하여 사용자 인증 처리
 
 ## Websocket
 
@@ -27,9 +32,15 @@ application = ProtocolTypeRouter(
 
 ```python
 ...
-async def connect(self):
-    room_id = self.scope["url_route"]["kwargs"]["room_id"]
-    chat_room = await get_chat_room(room_id)
+    async def connect(self):
+        room_id = self.scope["url_route"]["kwargs"]["room_id"]
+        chat_room = await get_chat_room(room_id)
+
+        if chat_room is None:
+            await self.close()
+            return
+        else:
+            await self.accept()
 ..
 ```
 
@@ -54,9 +65,9 @@ async def receive(self, text_data=None, bytes_data=None):
 
 `recieve`함수를 통해 클라이언트가 웹 소켓에 데이터를 전송하면, 직접 만든 `add_chat_history` 함수를 통해 DB에 해당 메시지를 저장하고, `ask_gpt` 함수를 통해 ChatGPT에게 요청을 전송
 
-## JWT 사용
+하지만 유저가 하루당 요청할수 있는 횟수 한계에 도달하면, 대화 내역은 저장되지 않고, 서버에 웹소켓 연결을 끊음
 
-장고에서 기본적으로 사용하는 세션 방식 또는 기본 Token 방식을 사용하지 않고, JWT 토큰을 사용하여 사용자 인증 처리
+ChatGPT에게 답변을 받게 되면, 서버가 웹소켓에 데이터를 전송하여 클라이언트에게 전송
 
 ## 자동 로그인
 
@@ -86,3 +97,28 @@ class AutoLoginAPI(TokenRefreshView):
 ```
 
 `dispatch`함수를 오버라이드하여 응답을 보내기 전에 캐치하고, 새로 발급 받은 access token을 사용하여, `user_id`를 추출하고, 유저 정보를 가져와서 직렬화하여 새로운 access token과 함께 클라이언트에게 전송
+
+## Open AI Client
+
+커스텀 `MyOpenAiClient` 클래스를 정의
+
+```python
+class MyOpenAiClient():
+    def __init__(self, ):
+        self.client = AsyncOpenAI(
+            api_key=env("OPEN_AI"))
+        self.sytem_promp: list = []
+        self.history: list = []
+        self.new_conversation: list[UserMessage | AssistantMessage] = []
+...
+```
+
+```python
+class ChatConsumer(AsyncWebsocketConsumer):
+    def __init__(self):
+        self.client = MyOpenAiClient()
+        super().__init__()
+...
+```
+
+위와 같이 Consumer에 하나의 client를 생성하여 Open Ai과 통신하도록 설정함으로써, 웹소켓에 연결하고 메시지를 클라이언트한테 전송 받으면 곧바로 DB에 채팅 내역 저장과, ChatGPT에게 요청을 전송
