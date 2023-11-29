@@ -5,14 +5,40 @@ OpenAI Api를 활용하여 챗봇을 DRF으로 만드는 프로젝트
 ## 목차
 
 1. [프로젝트 목표](#프로젝트-목표)
-2. [요구 사항](#요구사항)
-3. [ERD](#ERD)
+2. [기술 스택](#기술-스택)
+3. [요구 사항](#요구사항)
+4. [ERD](#ERD)
+5. [WBS](#wbs)
+6. [아키텍쳐](#아키텍처)
+7. [폴더 구조](#폴더-구조)
+8. [Api 명세서](#api-명세서)
+9. [기능](#기능)
+10. [프론트](#프론트)
+11. [배포](#배포)
+12 [이슈](#이슈)
 
 ## 프로젝트 목표
 
 - OpenAi Api과 서버를 연결
 - Websocket을 통해 서버와 실시간으로 통신
 - RestAPI로 DRF 서버와 통신
+
+## 기술 스택
+
+- FrontEnd
+
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=Dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=Flutter&logoColor=white">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+
+- BackEnd
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=Django&logoColor=white">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white">
+<img src="https://img.shields.io/badge/WebSocket-E6452F?style=flat-square&logo=Websockets&logoColor=white">
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=Postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
 
 ## 요구사항
 
@@ -122,7 +148,7 @@ class ChatHistory(BaseTime):
 
 Open Ai과 관련된 기능은 app으로 등록하지 않고 디렉토리를 따로 만들어 관리
 
-해당 폴더에는 직접 정의한 `MyOpenAiClient` 클래스가 존재하고, 이 클래스를 통해 OpenAi과 통신
+해당 폴더에는 직접 정의한 `MyOpenAiClient` 클래스가 존재하고, 이를 통해 OpenAi과 통신
 
 ---
 
