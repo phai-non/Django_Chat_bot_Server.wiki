@@ -25,12 +25,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/accounts/login/",
-							"protocol": "http",
+							"raw": "{{server}}/accounts/login/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"accounts",
 								"login",
@@ -56,12 +54,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/accounts/login/",
-							"protocol": "http",
+							"raw": "{{server}}/accounts/login/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"accounts",
 								"login",
@@ -70,80 +66,7 @@
 						},
 						"description": "로그인 하는 API"
 					},
-					"response": [
-						{
-							"name": "로그인2",
-							"originalRequest": {
-								"method": "POST",
-								"header": [],
-								"body": {
-									"mode": "raw",
-									"raw": "{\n  \"email\": \"test@test.com\",\n  \"sns_id\": null,\n  \"password\": \"1234\",\n  \"social_type\": \"email\"\n}",
-									"options": {
-										"raw": {
-											"language": "json"
-										}
-									}
-								},
-								"url": {
-									"raw": "http://localhost:8000/accounts/login/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"accounts",
-										"login",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "POST"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "614"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"user\": {\n        \"id\": 2,\n        \"nickname\": \"test\",\n        \"email\": \"test@test.com\",\n        \"sns_id\": null,\n        \"social_type\": \"email\",\n        \"chat_count\": 0\n    },\n    \"token\": {\n        \"access_token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzAxMDY1MTY1LCJpYXQiOjE3MDEwNjE1NjUsImp0aSI6IjlmYjU2NmMyNzQ2YzQyM2RhY2I5OTI0ODAxYTE4YjY4IiwidXNlcl9pZCI6Mn0.Jgd-acPx8Nw8siNmQXrll23OGP-_2ma5caRJvxxvoJ4\",\n        \"refresh_token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTcwMTE0Nzk2NSwiaWF0IjoxNzAxMDYxNTY1LCJqdGkiOiI0Yjk5YWJjMjA2MWE0NDQyYmEwODc3ZjU4MGU0OGUxZSIsInVzZXJfaWQiOjJ9.Hkv9PzDs2Y2ATr0u9XoDIAKIpc7FUCrxdv6fomwz_W0\"\n    }\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "회원가입",
@@ -160,12 +83,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/accounts/register/",
-							"protocol": "http",
+							"raw": "{{server}}/accounts/register/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"accounts",
 								"register",
@@ -192,12 +113,10 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/accounts/myinfo/",
-							"protocol": "http",
+							"raw": "{{server}}/accounts/myinfo/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"accounts",
 								"myinfo",
@@ -206,71 +125,7 @@
 						},
 						"description": "유저 정보를 조회하는 API"
 					},
-					"response": [
-						{
-							"name": "내 정보",
-							"originalRequest": {
-								"method": "GET",
-								"header": [],
-								"url": {
-									"raw": "http://localhost:8000/accounts/myinfo/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"accounts",
-										"myinfo",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, PATCH"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "91"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"id\": 1,\n    \"nickname\": \"Elsa\",\n    \"email\": \"daehyeon@gmail.com\",\n    \"sns_id\": null,\n    \"social_type\": \"email\"\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "내 정보 수정",
@@ -297,12 +152,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/accounts/myinfo/",
-							"protocol": "http",
+							"raw": "{{server}}/accounts/myinfo/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"accounts",
 								"myinfo",
@@ -311,80 +164,7 @@
 						},
 						"description": "유저 정보중 일부 (nickname)만 수정하는 API\n\n나머지 유저정보는 변경이 불가능"
 					},
-					"response": [
-						{
-							"name": "내 정보 수정",
-							"originalRequest": {
-								"method": "PATCH",
-								"header": [],
-								"body": {
-									"mode": "raw",
-									"raw": "{\n    \"nickname\": \"Delly\"\n}",
-									"options": {
-										"raw": {
-											"language": "json"
-										}
-									}
-								},
-								"url": {
-									"raw": "http://localhost:8000/accounts/myinfo/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"accounts",
-										"myinfo",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, PATCH"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "92"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"id\": 1,\n    \"nickname\": \"Delly\",\n    \"email\": \"daehyeon@gmail.com\",\n    \"sns_id\": null,\n    \"social_type\": \"email\"\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "자동 로그인",
@@ -404,12 +184,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/accounts/auto-login/",
-							"protocol": "http",
+							"raw": "{{server}}/accounts/auto-login/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"accounts",
 								"auto-login",
@@ -418,80 +196,7 @@
 						},
 						"description": "# 자동 로그인을 구현한 API\n\napi를 호출하기 위해선 `refresh token`이 필요."
 					},
-					"response": [
-						{
-							"name": "자동 로그인",
-							"originalRequest": {
-								"method": "POST",
-								"header": [],
-								"body": {
-									"mode": "raw",
-									"raw": "{\n    \"refresh\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTcwMTE0NzcxNywiaWF0IjoxNzAxMDYxMzE3LCJqdGkiOiJkYmFhM2IzZjM1ZDk0NmEyYTBkYjk3MDNiZGI1YzA0YyIsInVzZXJfaWQiOjF9.bZazjidjNEtVrNFaUOtxtDBTDelHA0-bXrzYBxZtXPY\"\n}",
-									"options": {
-										"raw": {
-											"language": "json"
-										}
-									}
-								},
-								"url": {
-									"raw": "http://localhost:8000/accounts/auto-login/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"accounts",
-										"auto-login",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "POST, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "347"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"user\": {\n        \"id\": 1,\n        \"nickname\": \"Delly\",\n        \"email\": \"daehyeon@gmail.com\",\n        \"sns_id\": null,\n        \"social_type\": \"email\"\n    },\n    \"access_token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzAxMDY1MjMxLCJpYXQiOjE3MDEwNjEzMTcsImp0aSI6ImMwN2ZiYTU3ODUxNDQ0YzliZTkwMTA4ZmQxYjIzNTE1IiwidXNlcl9pZCI6MX0.L6EzmC2z8Zm3jpuVhEvHJ0DdloIuvqAuNtqBShsN3xY\"\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "리프레쉬 토큰 재발급",
@@ -511,12 +216,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/accounts/refresh/",
-							"protocol": "http",
+							"raw": "{{server}}/accounts/refresh/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"accounts",
 								"refresh",
@@ -525,80 +228,7 @@
 						},
 						"description": "`refresh token`을 이용하여 새로운 `access token`을 재발급하는 API"
 					},
-					"response": [
-						{
-							"name": "리프레쉬 토큰 재발급",
-							"originalRequest": {
-								"method": "POST",
-								"header": [],
-								"body": {
-									"mode": "raw",
-									"raw": "{\n    \"refresh\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTcwMTE0NzcxNywiaWF0IjoxNzAxMDYxMzE3LCJqdGkiOiJkYmFhM2IzZjM1ZDk0NmEyYTBkYjk3MDNiZGI1YzA0YyIsInVzZXJfaWQiOjF9.bZazjidjNEtVrNFaUOtxtDBTDelHA0-bXrzYBxZtXPY\"\n}",
-									"options": {
-										"raw": {
-											"language": "json"
-										}
-									}
-								},
-								"url": {
-									"raw": "http://localhost:8000/accounts/refresh/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"accounts",
-										"refresh",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "POST, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "241"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"access\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzAxMDY1MjQ3LCJpYXQiOjE3MDEwNjEzMTcsImp0aSI6ImZkMzRiNzg1YTE4MzQyNWVhOTQ5Y2FhYjNhMzlhMWRkIiwidXNlcl9pZCI6MX0.5AHOIEb5GnI7eLkhMH65ZN8ZRi9EWOLINShbTL6D13I\"\n}"
-						}
-					]
+					"response": []
 				}
 			],
 			"description": "**계졍 관련 API들**"
@@ -622,12 +252,10 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/chat/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								""
@@ -635,70 +263,7 @@
 						},
 						"description": "유저가 생성한 모드 채팅방 목록을 조회하는 API"
 					},
-					"response": [
-						{
-							"name": "채팅방 목록",
-							"originalRequest": {
-								"method": "GET",
-								"header": [],
-								"url": {
-									"raw": "http://localhost:8000/chat/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, POST, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "422"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"chat_rooms\": [\n        {\n            \"id\": 1,\n            \"name\": \"new chat 1\",\n            \"created_at\": \"2023-11-23T21:33:34.228288+09:00\"\n        },\n        {\n            \"id\": 2,\n            \"name\": \"Python 채팅방\",\n            \"created_at\": \"2023-11-23T22:19:19.832989+09:00\"\n        },\n        {\n            \"id\": 3,\n            \"name\": \"새로운 채팅방\",\n            \"created_at\": \"2023-11-25T23:22:50.983042+09:00\"\n        },\n        {\n            \"id\": 4,\n            \"name\": \"또 다른 채팅방\",\n            \"created_at\": \"2023-11-25T23:27:40.295897+09:00\"\n        },\n        {\n            \"id\": 5,\n            \"name\": \"안녕\",\n            \"created_at\": \"2023-11-26T15:24:14.067185+09:00\"\n        }\n    ]\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "채팅방 생성",
@@ -725,12 +290,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/chat/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								""
@@ -756,12 +319,10 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/chat/5/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/5/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"5",
@@ -770,71 +331,7 @@
 						},
 						"description": "특정 채팅방의 상세 정보를 조회하는 API"
 					},
-					"response": [
-						{
-							"name": "채팅방 상세",
-							"originalRequest": {
-								"method": "GET",
-								"header": [],
-								"url": {
-									"raw": "http://localhost:8000/chat/5/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										"5",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "131"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"chat_room\": {\n        \"id\": 5,\n        \"name\": \"채팅방 5번\",\n        \"created_at\": \"2023-11-26T15:24:14.067185+09:00\"\n    },\n    \"system_prompt\": [],\n    \"chat_history\": []\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "채팅방 삭제",
@@ -852,12 +349,10 @@
 						"method": "DELETE",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/chat/5/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/5/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"5",
@@ -866,71 +361,7 @@
 						},
 						"description": "특정 채팅방의 상세 정보를 조회하는 API"
 					},
-					"response": [
-						{
-							"name": "채팅방 상세",
-							"originalRequest": {
-								"method": "GET",
-								"header": [],
-								"url": {
-									"raw": "http://localhost:8000/chat/5/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										"5",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "131"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"chat_room\": {\n        \"id\": 5,\n        \"name\": \"채팅방 5번\",\n        \"created_at\": \"2023-11-26T15:24:14.067185+09:00\"\n    },\n    \"system_prompt\": [],\n    \"chat_history\": []\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "채팅방 상세 수정",
@@ -957,12 +388,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/chat/5/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/5/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"5",
@@ -971,80 +400,7 @@
 						},
 						"description": "특정 채팅방의 상세 정보를 조회하는 API"
 					},
-					"response": [
-						{
-							"name": "채팅방 상세 Copy",
-							"originalRequest": {
-								"method": "PUT",
-								"header": [],
-								"body": {
-									"mode": "raw",
-									"raw": "{\n    \"name\" : \"채팅방 5번\"\n}",
-									"options": {
-										"raw": {
-											"language": "json"
-										}
-									}
-								},
-								"url": {
-									"raw": "http://localhost:8000/chat/5/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										"5",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "80"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"id\": 5,\n    \"name\": \"채팅방 5번\",\n    \"created_at\": \"2023-11-26T15:24:14.067185+09:00\"\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "채팅방 대화 내역",
@@ -1062,12 +418,10 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/chat/1/history/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/1/history/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"1",
@@ -1077,72 +431,7 @@
 						},
 						"description": "특정 채팅방의 모든 대화 내역을 조회 하는 API"
 					},
-					"response": [
-						{
-							"name": "채팅방 대화 내역",
-							"originalRequest": {
-								"method": "GET",
-								"header": [],
-								"url": {
-									"raw": "http://localhost:8000/chat/1/history/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										"1",
-										"history",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "11182"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "[\n    {\n        \"id\": 39,\n        \"message\": \"코틀린의 장단점에 대해 설명해줘\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-24T22:42:07.189450+09:00\"\n    },\n    {\n        \"id\": 40,\n        \"message\": \"코틀린은 JVM(Java Virtual Machine)에서 동작하는 프로그래밍 언어로, 다음과 같은 장점과 단점을 갖고 있습니다.\\n\\n장점:\\n1. 자바와의 상호 운용성: 코틀린은 100% 자바와 상호 운용할 수 있는 언어입니다. 따라서 기존 자바 코드와 호환되며 자바 라이브러리와 프레임워크를 사용할 수 있습니다.\\n2. 간결하고 읽기 쉬운 문법: 코틀린은 간결하고 깔끔한 문법을 갖고 있어 코드를 작성하고 읽기 쉽습니다. 이러한 문법은 개발 생산성을 향상시킬 수 있습니다.\\n3. Null 안정성: 코틀린이 제공하는 타입 시스템은 null 값을 안전하게 다룰 수 있는 기능을 제공합니다. 이를 통해 NullPointerException과 같은 버그를 사전에 방지할 수 있습니다.\\n4. 확장 함수: 코틀린은 확장 함수라는 기능을 제공하여 기존 클래스에 새로운 함수를 추가할 수 있습니다. 이를 통해 기존 코드를 수정하지 않고도 새로운 기능을 추가할 수 있습니다.\\n5. 함수형 프로그래밍 지원: 코틀린은 함수형 프로그래밍 지원을 강화하여 람다식, 고차 함수, 순수 함수 등의 개념을 쉽게 사용할 수 있습니다. 이를 통해 코드의 추상화와 재사용성을 높일 수 있습니다.\\n\\n단점:\\n1. 상대적으로 높은 학습 곡선: 코틀린은 기존 자바 개발자가 익히는 데 시간이 조금 걸릴 수 있습니다. 또한 코틀린을 배우려는 개발자가 이전에 자바에 대한 기본 지식을 갖고 있어야 합니다.\\n2. 컴파일 속도: 코틀린은 자바 코드로 컴파일되므로 자바 컴파일러와 비슷한 성능을 가집니다. 컴파일 속도가 느려질 수 있는 경우가 있을 수 있습니다.\\n\\n코틀린은 자바 생태계와의 상호 운용성과 간결한 문법, 안정성 등의 장점을 갖고 있어 실무에서 많이 사용되는 언어입니다. 하지만 개발자의 선호도와 프로젝트의 특성에 따라 선택될 수 있습니다.\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-24T22:42:26.764040+09:00\"\n    },\n    {\n        \"id\": 41,\n        \"message\": \"코틀린 vs 파이썬, 너의 선택은?\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-24T22:43:41.313618+09:00\"\n    },\n    {\n        \"id\": 42,\n        \"message\": \"저는 AI 개발에 주로 사용되는 파이썬을 주로 사용하는데 익숙합니다. 파이썬은 간결하고 읽기 쉬운 문법을 갖고 있어 개발 생산성을 높일 수 있습니다. 또한 다양한 라이브러리와 프레임워크가 있어 머신 러닝, 딥 러닝, 자연어 처리 등 다양한 분야에서 활용할 수 있습니다.\\n\\n하지만 코틀린 역시 자바와의 상호 운용성이 우수하며, 안전한 널 처리와 확장 함수, 함수형 프로그래밍 지원 등 다양한 기능을 제공합니다. 또한 안드로이드 앱 개발에도 많이 사용되는 언어입니다.\\n\\n따라서 언어 선택은 프로젝트의 목적, 요구사항, 개발자의 선호도, 기술 스택 등 다양한 요소에 따라 달라집니다. 개발할 프로젝트의 특성과 필요한 기능을 고려하여 언어를 선택하는 것이 중요합니다.\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-24T22:43:49.821991+09:00\"\n    },\n    {\n        \"id\": 43,\n        \"message\": \"웹서버를 개발하는데 좋은 언어는 뭐야? 코틀린 or 파이썬?\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-24T22:46:00.785481+09:00\"\n    },\n    {\n        \"id\": 44,\n        \"message\": \"웹 서버를 개발하는 데에는 코틀린과 파이썬 둘 다 잘 사용될 수 있습니다. 각 언어의 특성과 장단점을 고려하여 선택하셔야 합니다.\\n\\n코틀린은 자바와의 상호 운용성이 좋으며 안정적이고 안전한 언어입니다. 또한 확장 함수와 함수형 프로그래밍 지원이 있어 코드의 재사용성과 유지 보수성을 높일 수 있습니다. 코틀린은 기본적으로 비동기 처리를 제공하며, Kotlin Coroutine을 이용해서 쉽게 비동기 코드를 작성할 수 있습니다. 이러한 특성으로 코틀린은 대규모 웹 서버 개발에 적합한 언어로 인정받고 있습니다. \\n\\n반면에 파이썬은 간결하고 읽기 쉬운 문법을 가지고 있으며, 다양한 웹 프레임워크인 Django, Flask 등을 통해 빠르고 쉽게 웹 서버를 개발할 수 있습니다. 또한 파이썬은 데이터 분석과 머신 러닝 분야에서 인기가 많아, 웹 서버 개발과 연동하여 데이터 처리 기능을 이용할 수 있습니다. 또한 비동기 처리를 위한 라이브러리인 asyncio를 사용하여 비동기 코드를 작성할 수도 있습니다.\\n\\n따라서 웹 서버 개발에 적합한 언어 선택은 개발자의 선호도와 프로젝트의 특성을 고려해야 합니다. 프로젝트의 규모, 성능 요구사항, 개발 생산성, 기술 스택, 커뮤니티의 활성화 정도 등을 고려하여 언어를 선택해야 합니다.\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-24T22:46:14.092411+09:00\"\n    },\n    {\n        \"id\": 45,\n        \"message\": \"안녕\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-25T11:16:33.804627+09:00\"\n    },\n    {\n        \"id\": 46,\n        \"message\": \"안녕하세요! 어떤 도움이 필요하신가요? 무엇을 도와드릴까요?\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-25T11:16:35.678994+09:00\"\n    },\n    {\n        \"id\": 47,\n        \"message\": \"Ktor에 대해 어떻게 생각해?\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-25T11:17:34.835640+09:00\"\n    },\n    {\n        \"id\": 48,\n        \"message\": \"Ktor는 JetBrains에서 개발한 경량 웹 프레임워크로, 코틀린으로 만들어진 웹 애플리케이션을 빠르고 간단하게 구축할 수 있는 도구입니다. Ktor는 비동기, 코루틴 기반의 웹 개발을 지원하며, 자바와의 상호 운용성도 뛰어납니다.\\n\\nKtor는 간결하고 직관적인 문법을 가지고 있어 개발자들이 코드를 빠르게 작성하고 이해할 수 있게 도와줍니다. 또한 모듈화와 의존성 주입을 지원하여 유연한 개발을 가능하게 합니다. Ktor에는 다양한 기능을 제공하는 플러그인들도 있어, 개발자들은 원하는 기능을 플러그인으로 추가하여 사용할 수 있습니다.\\n\\n또한 Ktor는 경량화 되어 있어서 시작 속도가 빠르고 메모리 사용량이 적습니다. 이러한 특징으로 인해 대규모나 높은 성능이 요구되는 시스템에서도 효과적으로 사용될 수 있습니다.\\n\\nKtor는 아직 비교적 새로운 프레임워크이지만, 코틀린 개발자들 사이에서 점점 더 인기를 얻고 있습니다. 다양한 기능과 확장성을 갖춘 Ktor는 웹 개발을 위한 강력한 도구로 활용될 수 있습니다. 하지만 선택할 프레임워크는 프로젝트의 목적과 요구사항에 따라 달라집니다. 따라서 Ktor를 사용할지 여부는 프로젝트의 특성을 고려하여 결정하는 것이 좋습니다.\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-25T11:17:45.128596+09:00\"\n    },\n    {\n        \"id\": 49,\n        \"message\": \"안녕 너의 이름은 뭐니?\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-27T11:48:05.864769+09:00\"\n    },\n    {\n        \"id\": 50,\n        \"message\": \"저는 파이썬 전문가입니다. 이름은 없습니다. 제가 도움이 필요한 곳에는 언제나 도움을 드리려고 노력하고 있습니다. 무엇을 도와드릴까요?\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-27T11:48:08.715705+09:00\"\n    },\n    {\n        \"id\": 51,\n        \"message\": \"파이썬의 장단점에 대해 간략하게 알려줘\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-27T11:48:22.120648+09:00\"\n    },\n    {\n        \"id\": 52,\n        \"message\": \"파이썬은 많은 장점을 가지고 있어 다음과 같이 정리할 수 있습니다.\\n\\n장점:\\n1. 간결하고 읽기 쉬운 문법: 파이썬은 직관적이고 간결한 문법을 가지고 있어 코드를 작성하고 읽기 쉽습니다. 이로 인해 개발 생산성을 높일 수 있습니다.\\n2. 다양한 라이브러리와 프레임워크: 파이썬은 다양한 라이브러리와 프레임워크를 갖고 있어 데이터 분석, 웹 개발, 인공지능 등 다양한 분야에서 활용할 수 있습니다.\\n3. 크로스 플랫폼 지원: 파이썬은 다양한 운영체제에서 동작할 수 있는 크로스 플랫폼 언어입니다. 따라서 어떤 환경에서든 파이썬 코드를 실행할 수 있습니다.\\n4. 자바와의 상호 운용성: 파이썬은 자바와의 상호 운용성이 우수합니다. 이를 통해 기존 자바 코드와 연동하여 사용하거나 자바 라이브러리를 사용할 수 있습니다.\\n5. 대규모 커뮤니티와 지원: 파이썬은 전세계적으로 많은 개발자들이 사용하며, 따라서 대규모 커뮤니티와 다양한 자료와 지원을 받을 수 있습니다.\\n\\n단점:\\n1. 상대적으로 느린 실행 속도: 파이썬은 인터프리터 언어라서 실행 속도가 느릴 수 있습니다. 따라서 특정 작업에 있어 타 언어와 비교했을 때 성능이 떨어질 수 있습니다.\\n2. 글로벌 인터프리터 락: 파이썬에서는 글로벌 인터프리터 락이 사용되어 동시에 한 번에 하나의 스레드만 코드를 실행할 수 있습니다.\\n\\n파이썬은 문법의 간결함과 다양한 라이브러리, 크로스 플랫폼 지원 등의 장점으로 많은 개발자들에게 사랑 받고 있습니다. 하지만 프로젝트의 특성과 요구사항에 따라서 언어 선택이 달라질 수 있습니다.\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-27T11:48:38.969208+09:00\"\n    },\n    {\n        \"id\": 53,\n        \"message\": \"안녕\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-27T11:49:51.743699+09:00\"\n    },\n    {\n        \"id\": 54,\n        \"message\": \"안녕하세요! 어떤 도움이 필요하신가요? 무엇을 도와드릴까요?\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-27T11:49:53.323871+09:00\"\n    },\n    {\n        \"id\": 55,\n        \"message\": \"코틀린이 뭐야?\",\n        \"role\": 1,\n        \"created_at\": \"2023-11-27T11:50:15.606852+09:00\"\n    },\n    {\n        \"id\": 56,\n        \"message\": \"코틀린(Kotlin)은 JetBrains에서 개발한 프로그래밍 언어로, 자바 플랫폼(JVM)에서 동작합니다. 코틀린은 자바와의 상호 운용성을 갖고 있어 기존 자바 코드와 호환되며, 자바 라이브러리와 프레임워크를 사용할 수 있습니다.\\n\\n코틀린은 간결하고 읽기 쉬운 문법을 지니고 있어 개발 생산성을 높일 수 있습니다. 이를테면, 널 안정성, 확장 함수, 데이터 클래스 등의 기능을 제공하여 코드의 가독성과 유지 보수성을 향상시킵니다. 또한 함수형 프로그래밍과 객체지향 프로그래밍을 모두 지원하며, 고차 함수, 람다식, 패턴 매칭 등 다양한 기능을 활용할 수 있습니다.\\n\\n코틀린은 안드로이드 애플리케이션 개발에도 널리 사용되고 있으며, 안드로이드 스튜디오와 같은 개발 도구에서도 지원됩니다. 또한 서버 사이드 개발이나 산업용 제어 시스템 등 다양한 영역에서 활용될 수 있습니다.\\n\\n요약하자면, 코틀린은 읽기 쉽고 간결한 문법을 가지며, 자바와 호환되어 자바 프로젝트와의 상호 운용성이 우수한 프로그래밍 언어입니다. 개발자들에게 쉽고 효과적인 개발 경험을 제공하는데 사용됩니다.\",\n        \"role\": 2,\n        \"created_at\": \"2023-11-27T11:50:27.644893+09:00\"\n    }\n]"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "채팅방 시스템 prompt",
@@ -1160,12 +449,10 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/chat/1/system",
-							"protocol": "http",
+							"raw": "{{server}}/chat/1/system",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"1",
@@ -1174,71 +461,7 @@
 						},
 						"description": "채팅방의 system prompt을 조회하는 API"
 					},
-					"response": [
-						{
-							"name": "채팅방 시스템 prompt",
-							"originalRequest": {
-								"method": "GET",
-								"header": [],
-								"url": {
-									"raw": "http://localhost:8000/chat/1/system",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										"1",
-										"system"
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, POST, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "133"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "[\n    {\n        \"id\": 1,\n        \"content\": \"너는 Kotlin에 대해 아주 잘 알고 있는 전문가야.\",\n        \"created_at\": \"2023-11-23T21:33:34.231724+09:00\"\n    }\n]"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "채팅방 시스템 prompt 생성",
@@ -1265,12 +488,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/chat/1/system",
-							"protocol": "http",
+							"raw": "{{server}}/chat/1/system",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"1",
@@ -1305,12 +526,10 @@
 							}
 						},
 						"url": {
-							"raw": "http://localhost:8000/chat/1/system/1/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/1/system/1/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"1",
@@ -1320,82 +539,7 @@
 							]
 						}
 					},
-					"response": [
-						{
-							"name": "채팅방 prompt 수정",
-							"originalRequest": {
-								"method": "PUT",
-								"header": [],
-								"body": {
-									"mode": "raw",
-									"raw": "{\n    \"content\" :\"너는 Kotlin에 대해 아주 잘 알고 있는 전문가야.\"\n}",
-									"options": {
-										"raw": {
-											"language": "json"
-										}
-									}
-								},
-								"url": {
-									"raw": "http://localhost:8000/chat/1/system/1/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										"1",
-										"system",
-										"1",
-										""
-									]
-								}
-							},
-							"status": "OK",
-							"code": 200,
-							"_postman_previewlanguage": "json",
-							"header": [
-								{
-									"key": "Content-Type",
-									"value": "application/json"
-								},
-								{
-									"key": "Vary",
-									"value": "Accept"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "131"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": "{\n    \"id\": 1,\n    \"content\": \"너는 Kotlin에 대해 아주 잘 알고 있는 전문가야.\",\n    \"created_at\": \"2023-11-23T21:33:34.231724+09:00\"\n}"
-						}
-					]
+					"response": []
 				},
 				{
 					"name": "채팅방 prompt 수정 삭제",
@@ -1413,12 +557,10 @@
 						"method": "DELETE",
 						"header": [],
 						"url": {
-							"raw": "http://localhost:8000/chat/1/system/2/",
-							"protocol": "http",
+							"raw": "{{server}}/chat/1/system/2/",
 							"host": [
-								"localhost"
+								"{{server}}"
 							],
-							"port": "8000",
 							"path": [
 								"chat",
 								"1",
@@ -1428,72 +570,37 @@
 							]
 						}
 					},
-					"response": [
-						{
-							"name": "채팅방 prompt 수정 삭제",
-							"originalRequest": {
-								"method": "DELETE",
-								"header": [],
-								"url": {
-									"raw": "http://localhost:8000/chat/1/system/2/",
-									"protocol": "http",
-									"host": [
-										"localhost"
-									],
-									"port": "8000",
-									"path": [
-										"chat",
-										"1",
-										"system",
-										"2",
-										""
-									]
-								}
-							},
-							"status": "No Content",
-							"code": 204,
-							"_postman_previewlanguage": "plain",
-							"header": [
-								{
-									"key": "Vary",
-									"value": "Accept, Cookie"
-								},
-								{
-									"key": "Allow",
-									"value": "GET, PUT, PATCH, DELETE, HEAD, OPTIONS"
-								},
-								{
-									"key": "X-Frame-Options",
-									"value": "DENY"
-								},
-								{
-									"key": "Content-Length",
-									"value": "0"
-								},
-								{
-									"key": "X-Content-Type-Options",
-									"value": "nosniff"
-								},
-								{
-									"key": "Referrer-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Cross-Origin-Opener-Policy",
-									"value": "same-origin"
-								},
-								{
-									"key": "Server",
-									"value": "daphne"
-								}
-							],
-							"cookie": [],
-							"body": null
-						}
-					]
+					"response": []
 				}
 			],
 			"description": "유저의 채팅방, 각 채팅방의 상세 데이터와 채팅 내역 등의 API"
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "server",
+			"value": "http://43.202.236.178:8080",
+			"type": "string"
 		}
 	]
 }
