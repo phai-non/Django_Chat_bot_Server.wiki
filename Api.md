@@ -2,7 +2,8 @@
 
 postman json 파일: [파일 보기](asset/DRF%20mini%20project.postman_collection.json)
 
-다운로드: [파일 다운로드](https://github.com/UkiDelly/Django_Chat_bot_Server/files/13486973/DRF.mini.project.postman_collection.json)
+다운로드: [다운로드](https://github.com/UkiDelly/Django_Chat_bot_Server/files/13512254/DRF.mini.project.postman_collection.json)
+
 
 ## 계정
 
